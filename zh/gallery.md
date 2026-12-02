@@ -33,33 +33,40 @@ en_url: /gallery/
     <span class="filter-tag active" data-filter="all">全部</span>
     <span class="filter-tag" data-filter="media">媒体报道</span>
     <span class="filter-tag" data-filter="moments">瞬间</span>
-    <span class="filter-tag" data-filter="dining">伙食</span>
+    <span class="filter-tag" data-filter="bites">伙食</span>
     <span class="filter-tag" data-filter="captures">摄影</span>
   </div>
 
     <div class="gallery-grid" id="gallery-grid">
-    <div class="gallery-item" data-category="dining">
+    <div class="gallery-item" data-category="bites">
+      <img src="{{ site.baseurl }}/photos/bites/261202.jpg" alt="261202">
+      <div class="gallery-overlay">
+        <span class="overlay-title">庆祝刚胜成为陈博士</span>
+        <span class="overlay-desc">2026-12-02 · 潮汕牛肉火锅</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="bites">
       <img src="{{ site.baseurl }}/photos/bites/261026.jpg" alt="261026">
       <div class="gallery-overlay">
         <span class="overlay-title">曾肇添展艺厅</span>
         <span class="overlay-desc">材料论坛2026暨材料学系成立典礼</span>
       </div>
     </div>
-    <div class="gallery-item" data-category="dining">
+    <div class="gallery-item" data-category="bites">
       <img src="{{ site.baseurl }}/photos/bites/261008.jpg" alt="261008">
       <div class="gallery-overlay">
         <span class="overlay-title">南北小廚</span>
         <span class="overlay-desc">2026-10-08 · 早茶</span>
       </div>
     </div>
-    <div class="gallery-item" data-category="dining">
+    <div class="gallery-item" data-category="bites">
       <img src="{{ site.baseurl }}/photos/bites/261005.jpg" alt="261005">
       <div class="gallery-overlay">
         <span class="overlay-title">南北小廚</span>
         <span class="overlay-desc">2026-10-05</span>
       </div>
     </div>
-    <div class="gallery-item" data-category="dining">
+    <div class="gallery-item" data-category="bites">
       <img src="{{ site.baseurl }}/photos/bites/261004.jpg" alt="261004">
       <div class="gallery-overlay">
         <span class="overlay-title">洪记海鲜</span>
@@ -148,7 +155,7 @@ en_url: /gallery/
         <span class="overlay-desc">YAO Research Group 聚餐留影</span>
       </div>
     </div>
-    <div class="gallery-item" data-category="dining">
+    <div class="gallery-item" data-category="bites">
       <img src="{{ site.baseurl }}/photos/bites/260516.jpeg" alt="260516">
       <div class="gallery-overlay">
         <span class="overlay-title">南北小廚</span>
