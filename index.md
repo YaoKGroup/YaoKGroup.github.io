@@ -10,6 +10,14 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
 
   <article class="home-news-item">
     <div class="home-news-copy">
+      <time datetime="2026-12-01">1. Dec. 2026</time>
+      <p>Prof. Yao gave a seminar talk, “Bioelectronic Interfacial Systems for Sensory and Health,” at the Department of Physics, Hong Kong Baptist University. Many thanks to Prof. Songsong Li for the invitation.</p>
+    </div>
+    <img src="/assets/img/news/2026-hkbu-physics-seminar.png" alt="Poster for Prof. Yao's seminar at the Department of Physics, Hong Kong Baptist University">
+  </article>
+
+  <article class="home-news-item">
+    <div class="home-news-copy">
       <time datetime="2026-11-15">15. Nov. 2026</time>
       <p>Prof. Yao gave an invited talk at the Flexible Electronic Devices and Brain-Computer Interfaces forum of the 6th Chinese Institute of Electronics Semiconductor Young Scholars Conference in Nanjing, China. Many thanks to Prof. Lijia Pan for the invitation.</p>
     </div>
