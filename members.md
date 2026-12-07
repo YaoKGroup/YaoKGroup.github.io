@@ -145,6 +145,7 @@ permalink: /members/
     <div class="member-info">
       <div class="member-name">Denis Kaizer</div>
       <div class="member-line">9. 2026-</div>
+      <div class="member-line">Computer Science</div>      
       <div class="member-line">Email: dkaizer[at]connect.ust.hk</div>
     </div>
   </div>
@@ -155,6 +156,7 @@ permalink: /members/
       <div class="member-name">LIU Haoxiang</div>
       <div class="member-line">9. 2026-</div>
       <div class="member-line">Visiting Student (University of Science and Technology Beijing)</div>
+      <div class="member-line">Intelligent Sensing Engineering</div>
       <div class="member-line">Email: hxliu.work[at]gmail.com</div>
     </div>
   </div>
@@ -164,6 +166,7 @@ permalink: /members/
     <div class="member-info">
       <div class="member-name">PANG Wintrick</div>
       <div class="member-line">10. 2026-</div>
+      <div class="member-line">Mechanical Engineering</div>      
       <div class="member-line">Email: hliwpang[at]connect.ust.hk</div>
     </div>
   </div>
@@ -173,6 +176,7 @@ permalink: /members/
     <div class="member-info">
       <div class="member-name">WU Chengyu</div>
       <div class="member-line">10. 2026-</div>
+      <div class="member-line">Innovation, Design and Technology</div>      
       <div class="member-line">Email: cwubz[at]connect.ust.hk</div>
     </div>
   </div>
