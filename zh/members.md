@@ -147,6 +147,7 @@ en_url: /members/
     <div class="member-info">
       <div class="member-name">Denis Kaizer</div>
       <div class="member-line">9. 2026-</div>
+      <div class="member-line">计算机科学</div>
       <div class="member-line">Email: dkaizer[at]connect.ust.hk</div>
     </div>
   </div>
@@ -157,6 +158,7 @@ en_url: /members/
       <div class="member-name">刘昊翔</div>
       <div class="member-line">9. 2026-</div>
       <div class="member-line">访问学生(北京科技大学)</div>
+      <div class="member-line">智能感知工程</div>
       <div class="member-line">邮箱：hxliu.work[at]gmail.com</div>
     </div>
   </div>
@@ -166,6 +168,7 @@ en_url: /members/
     <div class="member-info">
       <div class="member-name">彭谦乐</div>
       <div class="member-line">10. 2026-</div>
+      <div class="member-line">机械工程</div>
       <div class="member-line">Email: hliwpang[at]connect.ust.hk</div>
     </div>
   </div>
@@ -175,6 +178,7 @@ en_url: /members/
     <div class="member-info">
       <div class="member-name">吴承宇</div>
       <div class="member-line">10. 2026-</div>
+      <div class="member-line">创新设计与科技</div>
       <div class="member-line">Email: cwubz[at]connect.ust.hk</div>
     </div>
   </div>
