@@ -736,6 +736,26 @@ summary:hover .pub-count {
   background: #fff;
 }
 
+.home-news-more summary{
+  padding: 0.9rem 0;
+  color: var(--ust-blue);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.home-news-more summary:hover{
+  text-decoration: underline;
+}
+
+.home-news-more-close,
+.home-news-more[open] .home-news-more-open{
+  display: none;
+}
+
+.home-news-more[open] .home-news-more-close{
+  display: inline;
+}
+
 @media (max-width: 768px){
   .home-news-columns{
     grid-template-columns: 1fr;

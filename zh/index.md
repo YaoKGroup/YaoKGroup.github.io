@@ -39,37 +39,41 @@ en_url: /
         <img src="/assets/img/news/2026-cie-semiconductor-conference.jpg" alt="第6届中国电子学会半导体青年学术会议姚教授席卡">
       </article>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-11-07">2026年11月7日</time>
-          <p>姚教授受邀在中国香港举行的第三届 BMEMat-Advanced Materials 联合研讨会上作报告。感谢香港中文大学刘玉霞教授的邀请。</p>
-        </div>
-        <img src="/assets/img/news/2026-bmemat-am-invited-talk.jpg" alt="姚教授在第三届 BMEMat-Advanced Materials 联合研讨会上作邀请报告">
-      </article>
+      <details class="home-news-more">
+        <summary><span class="home-news-more-open">展开更多</span><span class="home-news-more-close">收起</span></summary>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-10-23">2026年10月23-25日</time>
-          <p>姚教授在第十届柔性与可拉伸电子国际研讨会（ISFSE 2026）担任分论坛六“柔性生物与医疗电子”主席。</p>
-        </div>
-        <img src="/assets/img/news/2026-isfse-session-chair.jpg" alt="ISFSE 2026 会议资料及姚教授的席卡">
-      </article>
-
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-10-18">2026年10月18日</time>
-          <p>姚教授在北京举行的第八届仿生工程国际会议（ICBE 2026）上作题为“Bioelectronic Interfacial Systems for Sensory and Health”的邀请报告，并担任分会场 5“Bionic Intelligent Device and System”主持人。感谢北京航空航天大学马治强教授的邀请。</p>
-        </div>
-        <img src="/assets/img/news/2026-icbe-invited-speaker.jpg" alt="姚教授在北京举行的 ICBE 2026 作邀请报告">
-      </article>
-
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-08-04">2026年8月4-6日</time>
-          <p>姚教授受邀在第七届柔性电子国际会议作邀请报告。感谢清华大学柏韧恒教授的邀请。</p>
-        </div>
-        <img src="/assets/img/news/2026-icfe-invited-speaker.jpg?v=20260822" alt="姚宽明教授第七届柔性电子国际会议邀请报告证书">
-      </article>
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-11-07">2026年11月7日</time>
+            <p>姚教授受邀在中国香港举行的第三届 BMEMat-Advanced Materials 联合研讨会上作报告。感谢香港中文大学刘玉霞教授的邀请。</p>
+          </div>
+          <img src="/assets/img/news/2026-bmemat-am-invited-talk.jpg" alt="姚教授在第三届 BMEMat-Advanced Materials 联合研讨会上作邀请报告">
+        </article>
+  
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-10-23">2026年10月23-25日</time>
+            <p>姚教授在第十届柔性与可拉伸电子国际研讨会（ISFSE 2026）担任分论坛六“柔性生物与医疗电子”主席。</p>
+          </div>
+          <img src="/assets/img/news/2026-isfse-session-chair.jpg" alt="ISFSE 2026 会议资料及姚教授的席卡">
+        </article>
+  
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-10-18">2026年10月18日</time>
+            <p>姚教授在北京举行的第八届仿生工程国际会议（ICBE 2026）上作题为“Bioelectronic Interfacial Systems for Sensory and Health”的邀请报告，并担任分会场 5“Bionic Intelligent Device and System”主持人。感谢北京航空航天大学马治强教授的邀请。</p>
+          </div>
+          <img src="/assets/img/news/2026-icbe-invited-speaker.jpg" alt="姚教授在北京举行的 ICBE 2026 作邀请报告">
+        </article>
+  
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-08-04">2026年8月4-6日</time>
+            <p>姚教授受邀在第七届柔性电子国际会议作邀请报告。感谢清华大学柏韧恒教授的邀请。</p>
+          </div>
+          <img src="/assets/img/news/2026-icfe-invited-speaker.jpg?v=20260822" alt="姚宽明教授第七届柔性电子国际会议邀请报告证书">
+        </article>
+      </details>
     </section>
 
     <section class="home-news-column" aria-labelledby="news-seminars">
@@ -99,37 +103,41 @@ en_url: /
         <img src="/assets/img/news/2026-cksri-seminar-series.png?v=20260829" alt="姚宽明教授 CKSRI Seminar Series 2026 海报">
       </article>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-08-04">2026年8月4日</time>
-          <p>姚教授受邀在复旦大学纤维电子材料与器件研究院作学术报告。感谢黄雅教授的邀请！</p>
-        </div>
-        <img src="/assets/img/news/2026-fudan-invited-talk.jpg?v=20260804" alt="姚宽明教授复旦大学邀请报告海报">
-      </article>
+      <details class="home-news-more">
+        <summary><span class="home-news-more-open">展开更多</span><span class="home-news-more-close">收起</span></summary>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-04-30">2026年4月30日</time>
-          <p>姚教授受邀在香港科技大学综合系统与设计系作学术报告。</p>
-        </div>
-        <img src="/assets/img/news/2026-isd-seminar.png?v=20260507" alt="姚宽明教授在香港科技大学综合系统与设计系学术报告海报">
-      </article>
-
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2025-04-26">2025年4月26日</time>
-          <p>姚教授应邀在线参加复旦大学国际智能纳米机器人与纳米系统研究院学术讲座，并作 40 分钟报告。感谢宋恩名教授的邀请！</p>
-        </div>
-        <img src="/assets/img/news/2025-iinn-talk.png?v=20260507" alt="姚宽明教授 IINN 邀请报告海报">
-      </article>
-
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2024-11-05">2024年11月5日</time>
-          <p>姚教授受邀在 iCANX Youth Talks 作 30 分钟线上报告。感谢王党校教授的邀请！</p>
-        </div>
-        <img src="/assets/img/news/2024-icanx-youth-talks.jpg?v=20260507" alt="姚宽明教授 iCANX Youth Talks 海报">
-      </article>
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-08-04">2026年8月4日</time>
+            <p>姚教授受邀在复旦大学纤维电子材料与器件研究院作学术报告。感谢黄雅教授的邀请！</p>
+          </div>
+          <img src="/assets/img/news/2026-fudan-invited-talk.jpg?v=20260804" alt="姚宽明教授复旦大学邀请报告海报">
+        </article>
+  
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-04-30">2026年4月30日</time>
+            <p>姚教授受邀在香港科技大学综合系统与设计系作学术报告。</p>
+          </div>
+          <img src="/assets/img/news/2026-isd-seminar.png?v=20260507" alt="姚宽明教授在香港科技大学综合系统与设计系学术报告海报">
+        </article>
+  
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2025-04-26">2025年4月26日</time>
+            <p>姚教授应邀在线参加复旦大学国际智能纳米机器人与纳米系统研究院学术讲座，并作 40 分钟报告。感谢宋恩名教授的邀请！</p>
+          </div>
+          <img src="/assets/img/news/2025-iinn-talk.png?v=20260507" alt="姚宽明教授 IINN 邀请报告海报">
+        </article>
+  
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2024-11-05">2024年11月5日</time>
+            <p>姚教授受邀在 iCANX Youth Talks 作 30 分钟线上报告。感谢王党校教授的邀请！</p>
+          </div>
+          <img src="/assets/img/news/2024-icanx-youth-talks.jpg?v=20260507" alt="姚宽明教授 iCANX Youth Talks 海报">
+        </article>
+      </details>
     </section>
 
     <section class="home-news-column" aria-labelledby="news-services">
