@@ -10,6 +10,22 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
 
   <article class="home-news-item">
     <div class="home-news-copy">
+      <time datetime="2026-12-06">6-7. Dec. 2026</time>
+      <p>Prof. Yao chaired Special Invited Session 10: Tactile and Haptic Interfaces for Embodied AI at IEEE-EPIC 2026 in Shenzhen, China.</p>
+    </div>
+    <img src="/assets/img/news/2026-ieee-epic-session-10.png" alt="Programme for IEEE-EPIC 2026 Special Invited Session 10 chaired by Prof. Yao">
+  </article>
+
+  <article class="home-news-item">
+    <div class="home-news-copy">
+      <time datetime="2026-12-05">5. Dec. 2026</time>
+      <p>Prof. Yao gave an invited talk at Advanced Device Forum 2026 at The Hong Kong University of Science and Technology (Guangzhou). Many thanks to Prof. Sihan Chen for the invitation.</p>
+    </div>
+    <img src="/assets/img/news/2026-hkust-gz-advanced-device-forum.jpg" alt="Programme for Advanced Device Forum 2026 at HKUST (Guangzhou)">
+  </article>
+
+  <article class="home-news-item">
+    <div class="home-news-copy">
       <time datetime="2026-12-01">1. Dec. 2026</time>
       <p>Prof. Yao gave a seminar talk, “Bioelectronic Interfacial Systems for Sensory and Health,” at the Department of Physics, Hong Kong Baptist University. Many thanks to Prof. Songsong Li for the invitation.</p>
     </div>

@@ -13,6 +13,22 @@ en_url: /
 
   <article class="home-news-item">
     <div class="home-news-copy">
+      <time datetime="2026-12-06">2026年12月6-7日</time>
+      <p>姚教授在深圳举行的 IEEE-EPIC 2026 会议上担任特别邀请专题 10“面向具身智能的触觉与触感交互界面”主席。</p>
+    </div>
+    <img src="/assets/img/news/2026-ieee-epic-session-10.png" alt="姚教授担任主席的 IEEE-EPIC 2026 特别邀请专题 10 议程">
+  </article>
+
+  <article class="home-news-item">
+    <div class="home-news-copy">
+      <time datetime="2026-12-05">2026年12月5日</time>
+      <p>姚教授受邀在香港科技大学（广州）Advanced Device Forum 2026 作报告。感谢陈思翰教授的邀请。</p>
+    </div>
+    <img src="/assets/img/news/2026-hkust-gz-advanced-device-forum.jpg" alt="香港科技大学（广州）Advanced Device Forum 2026 议程">
+  </article>
+
+  <article class="home-news-item">
+    <div class="home-news-copy">
       <time datetime="2026-12-01">2026年12月1日</time>
       <p>姚教授受邀在香港浸会大学物理系作题为“Bioelectronic Interfacial Systems for Sensory and Health”的学术报告。感谢李松松教授的邀请。</p>
     </div>
