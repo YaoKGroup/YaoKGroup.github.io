@@ -571,6 +571,20 @@ summary:hover .pub-count {
   border-radius: 2px;
 }
 
+.journal-carousel .cards-wrapper--three-covers {
+  justify-content: center;
+}
+
+.journal-carousel .cards-wrapper--three-covers .cover-wrapper {
+  flex: 0 1 33.333%;
+  max-width: 240px;
+  padding: 0 6px;
+}
+
+.journal-carousel .cards-wrapper--three-covers .cover-img {
+  max-height: 260px;
+}
+
 /* Hover effect for covers */
 .cover-img:hover {
   transform: scale(1.08);

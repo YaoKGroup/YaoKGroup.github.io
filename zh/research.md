@@ -292,6 +292,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     if (totalItems <= visibleCount) {
+      if (totalItems === 3) wrapper.classList.add('cards-wrapper--three-covers');
       wrapper.style.transition = 'none';
       wrapper.style.transform = 'translateX(0)';
       prevBtn.style.display = 'none';
