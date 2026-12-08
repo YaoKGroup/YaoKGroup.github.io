@@ -51,6 +51,17 @@
           </li>
           {% endif %}
 
+          {% if site.social-network-links.web-of-science %}
+          <li class="list-inline-item">
+            <a class="footer-icon-link" href="{{ site.social-network-links.web-of-science }}" target="_blank" rel="noopener noreferrer" aria-label="Web of Science" title="Web of Science">
+              <span class="fa-stack" aria-hidden="true">
+                <i class="fas fa-circle fa-stack-2x"></i>
+                <i class="ai ai-researcherid fa-stack-1x fa-inverse" style="font-size: 1.5em; line-height: 1.35em;"></i>
+              </span>
+            </a>
+          </li>
+          {% endif %}
+
           {% if site.social-network-links.linkedin %}
           <li class="list-inline-item">
             <a class="footer-icon-link" href="{{ site.social-network-links.linkedin }}" target="_blank" aria-label="LinkedIn">
