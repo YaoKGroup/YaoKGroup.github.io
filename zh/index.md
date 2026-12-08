@@ -143,6 +143,14 @@ en_url: /
     <section class="home-news-column" aria-labelledby="news-services">
       <h3 id="news-services">学术服务</h3>
 
+      <article class="home-news-item">
+        <div class="home-news-copy">
+          <time datetime="2026-12">2026年12月</time>
+          <p>姚教授加入 <em>Wearable Electronics</em> 青年编委会。</p>
+        </div>
+        <img src="/assets/img/news/2026-wearable-electronics-youth-editorial-board.png" alt="Wearable Electronics 期刊封面">
+      </article>
+
       <article class="home-news-item home-news-item--text-only">
         <div class="home-news-copy">
           <time datetime="2026-08-25">2026年8月25日</time>
@@ -158,13 +166,17 @@ en_url: /
         <img src="/assets/img/news/2026-bmemat-youth-editorial-board.png?v=20260507" alt="BMEMat 标志">
       </article>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2024-08">2024年8月</time>
-          <p>姚教授开始担任 <a href="https://www.mdpi.com/journal/biosensors/special_issues/L9654K96KV" target="_blank"><em>Biosensors</em> 特刊：Advanced Bioelectronics for Healthcare Monitoring and Disease Diagnosis</a> 客座编辑。欢迎投稿！</p>
-        </div>
-        <img src="/assets/img/news/2024-biosensors-guest-editor.png?v=20260507" alt="Biosensors 客座编辑列表">
-      </article>
+      <details class="home-news-more">
+        <summary><span class="home-news-more-open">展开更多</span><span class="home-news-more-close">收起</span></summary>
+
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2024-08">2024年8月</time>
+            <p>姚教授开始担任 <a href="https://www.mdpi.com/journal/biosensors/special_issues/L9654K96KV" target="_blank"><em>Biosensors</em> 特刊：Advanced Bioelectronics for Healthcare Monitoring and Disease Diagnosis</a> 客座编辑。欢迎投稿！</p>
+          </div>
+          <img src="/assets/img/news/2024-biosensors-guest-editor.png?v=20260507" alt="Biosensors 客座编辑列表">
+        </article>
+      </details>
     </section>
   </div>
 </section>

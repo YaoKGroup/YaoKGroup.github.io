@@ -140,6 +140,14 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
     <section class="home-news-column" aria-labelledby="news-services">
       <h3 id="news-services">Academic Services</h3>
 
+      <article class="home-news-item">
+        <div class="home-news-copy">
+          <time datetime="2026-12">Dec. 2026</time>
+          <p>Prof. Yao joined the Youth Editorial Board of <em>Wearable Electronics</em>.</p>
+        </div>
+        <img src="/assets/img/news/2026-wearable-electronics-youth-editorial-board.png" alt="Wearable Electronics journal cover">
+      </article>
+
       <article class="home-news-item home-news-item--text-only">
         <div class="home-news-copy">
           <time datetime="2026-08-25">25. Aug. 2026</time>
@@ -155,13 +163,17 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
         <img src="/assets/img/news/2026-bmemat-youth-editorial-board.png?v=20260507" alt="BMEMat logo">
       </article>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2024-08">Aug. 2024</time>
-          <p>Prof. Yao started to serve as a guest editor for <a href="https://www.mdpi.com/journal/biosensors/special_issues/L9654K96KV" target="_blank">Biosensors | special issue: Advanced Bioelectronics for Healthcare Monitoring and Disease Diagnosis</a>. Submissions are welcomed!</p>
-        </div>
-        <img src="/assets/img/news/2024-biosensors-guest-editor.png?v=20260507" alt="Biosensors guest editor listing for Prof. Kuanming Yao">
-      </article>
+      <details class="home-news-more">
+        <summary><span class="home-news-more-open">Show more</span><span class="home-news-more-close">Show less</span></summary>
+
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2024-08">Aug. 2024</time>
+            <p>Prof. Yao started to serve as a guest editor for <a href="https://www.mdpi.com/journal/biosensors/special_issues/L9654K96KV" target="_blank">Biosensors | special issue: Advanced Bioelectronics for Healthcare Monitoring and Disease Diagnosis</a>. Submissions are welcomed!</p>
+          </div>
+          <img src="/assets/img/news/2024-biosensors-guest-editor.png?v=20260507" alt="Biosensors guest editor listing for Prof. Kuanming Yao">
+        </article>
+      </details>
     </section>
   </div>
 </section>
