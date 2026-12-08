@@ -95,6 +95,13 @@ en_url: /gallery/
       </div>
     </div>
     <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-hkbu-physics-seminar-group.jpg" alt="香港浸会大学物理系报告合影">
+      <div class="gallery-overlay">
+        <span class="overlay-title">香港浸会大学物理系报告合影</span>
+        <span class="overlay-desc">2026年12月1日</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
       <img src="{{ site.baseurl }}/photos/moments/2026-11-yu-lab-alumni-reunion-01.jpg" alt="Yu Lab alumni reunion at HKUST, Nov.2026">
       <div class="gallery-overlay">
         <span class="overlay-title">Yu Lab alumni reunion at HKUST, Nov.2026</span>

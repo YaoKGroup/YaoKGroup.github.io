@@ -199,6 +199,13 @@ permalink: /gallery/
       </div>
     </div>
     <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-hkbu-physics-seminar-group.jpg" alt="Group photo at the HKBU Department of Physics seminar">
+      <div class="gallery-overlay">
+        <span class="overlay-title">Group photo at the HKBU Department of Physics seminar</span>
+        <span class="overlay-desc">1 Dec. 2026</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
       <img src="{{ site.baseurl }}/photos/moments/2026-11-yu-lab-alumni-reunion-01.jpg" alt="Yu Lab alumni reunion at HKUST, Nov.2026">
       <div class="gallery-overlay">
         <span class="overlay-title">Yu Lab alumni reunion at HKUST, Nov.2026</span>
