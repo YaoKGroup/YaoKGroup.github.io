@@ -178,6 +178,27 @@ permalink: /gallery/
       </div>
     </div>
     <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-hkust-gz-advanced-device-forum.jpg" alt="Advanced Device Forum 2026 at HKUST (Guangzhou)">
+      <div class="gallery-overlay">
+        <span class="overlay-title">Advanced Device Forum 2026 at HKUST (Guangzhou)</span>
+        <span class="overlay-desc">Dec. 2026</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-cksri-gz-visit.jpg" alt="Visit to CKSRI at HKUST (Guangzhou)">
+      <div class="gallery-overlay">
+        <span class="overlay-title">Visit to CKSRI at HKUST (Guangzhou)</span>
+        <span class="overlay-desc">Dec. 2026</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-ieee-epic-wen-jung-li.jpg" alt="With conference chair Prof. Wen Jung Li at IEEE-EPIC 2026">
+      <div class="gallery-overlay">
+        <span class="overlay-title">With conference chair Prof. Wen Jung Li at IEEE-EPIC 2026</span>
+        <span class="overlay-desc">Dec. 2026</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
       <img src="{{ site.baseurl }}/photos/moments/2026-11-yu-lab-alumni-reunion-01.jpg" alt="Yu Lab alumni reunion at HKUST, Nov.2026">
       <div class="gallery-overlay">
         <span class="overlay-title">Yu Lab alumni reunion at HKUST, Nov.2026</span>

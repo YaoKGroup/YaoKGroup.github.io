@@ -74,6 +74,27 @@ en_url: /gallery/
       </div>
     </div>
     <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-hkust-gz-advanced-device-forum.jpg" alt="港科大（广州）Advanced Device Forum 2026">
+      <div class="gallery-overlay">
+        <span class="overlay-title">港科大（广州）Advanced Device Forum 2026</span>
+        <span class="overlay-desc">2026年12月</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-cksri-gz-visit.jpg" alt="参观郑家纯机器人研究院（广州）">
+      <div class="gallery-overlay">
+        <span class="overlay-title">参观郑家纯机器人研究院（广州）</span>
+        <span class="overlay-desc">2026年12月</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
+      <img src="{{ site.baseurl }}/photos/moments/2026-12-ieee-epic-wen-jung-li.jpg" alt="IEEE-EPIC 2026 与大会主席李文荣教授合影">
+      <div class="gallery-overlay">
+        <span class="overlay-title">IEEE-EPIC 2026 与大会主席李文荣教授合影</span>
+        <span class="overlay-desc">2026年12月</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="moments">
       <img src="{{ site.baseurl }}/photos/moments/2026-11-yu-lab-alumni-reunion-01.jpg" alt="Yu Lab alumni reunion at HKUST, Nov.2026">
       <div class="gallery-overlay">
         <span class="overlay-title">Yu Lab alumni reunion at HKUST, Nov.2026</span>
