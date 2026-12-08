@@ -13,14 +13,14 @@ en_url: /contact/
     <div style="margin-bottom: 20px;">
       <div style="margin-bottom: 5px; font-size: 1.5em; color: #2F6FA8; font-family: inherit;">姚宽明教授</div>
       
-      <p style="margin-top: 0; color: #2F6FA8; line-height: 1.6; font-style: normal; font-family: inherit;">
-        综合系统与设计系<br>
-        材料系<br>
-        智能制造中心<br>
-        郑家纯机器人研究院<br>
-        香港科技大学深港协同创新研究院<br>
-        香港科技大学<br>中国香港
-      </p>
+      <ul style="margin: 0; padding-left: 1.3em; color: #2F6FA8; line-height: 1.6; font-family: inherit;">
+        <li><a href="https://isd.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">综合系统与设计系</a></li>
+        <li><a href="https://mat.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">材料系</a></li>
+        <li><a href="https://smc-dev.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">智能制造中心</a></li>
+        <li><a href="https://ri.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">郑家纯机器人研究院</a></li>
+        <li><a href="https://shciri.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">香港科技大学深港协同创新研究院</a></li>
+      </ul>
+      <p style="margin: 0.5rem 0 0; color: #2F6FA8; line-height: 1.6; font-family: inherit;">香港科技大学<br>中国香港</p>
     </div>
 
     <ul style="list-style: none; padding-left: 0; line-height: 2; margin-top: 20px; font-family: inherit;">

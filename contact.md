@@ -11,14 +11,14 @@ permalink: /contact/
     <div style="margin-bottom: 20px;">
       <div style="margin-bottom: 5px; font-size: 1.5em; color: #2F6FA8; font-family: inherit;">Prof. Kuanming Yao</div>
       
-      <p style="margin-top: 0; color: #2F6FA8; line-height: 1.6; font-style: normal; font-family: inherit;">
-        Division of Integrative Systems and Design<br>
-        Department of Materials<br>
-        Center for Smart Manufacturing<br>
-        Cheng Kar-Shun Robotics Institute<br>
-        HKUST Shenzhen–Hong Kong Collaborative Innovation Research Institute<br>
-        The Hong Kong University of Science and Technology,<br>Hong Kong
-      </p>
+      <ul style="margin: 0; padding-left: 1.3em; color: #2F6FA8; line-height: 1.6; font-family: inherit;">
+        <li><a href="https://isd.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">Division of Integrative Systems and Design</a></li>
+        <li><a href="https://mat.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">Department of Materials</a></li>
+        <li><a href="https://smc-dev.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">Center for Smart Manufacturing</a></li>
+        <li><a href="https://ri.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">Cheng Kar-Shun Robotics Institute</a></li>
+        <li><a href="https://shciri.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">HKUST Shenzhen–Hong Kong Collaborative Innovation Research Institute</a></li>
+      </ul>
+      <p style="margin: 0.5rem 0 0; color: #2F6FA8; line-height: 1.6; font-family: inherit;">The Hong Kong University of Science and Technology,<br>Hong Kong</p>
     </div>
 
     <ul style="list-style: none; padding-left: 0; line-height: 2; margin-top: 20px; font-family: inherit;">
