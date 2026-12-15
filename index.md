@@ -14,30 +14,46 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
 
       <article class="home-news-item">
         <div class="home-news-copy">
+          <time datetime="2026-12-13">13. Dec. 2026</time>
+          <p>Prof. Yao gave an invited talk at the 2026 CICC 2nd Conference on Embodied Intelligent Systems and Applications &amp; Embodied Intelligence Algorithm Challenge in Shenzhen, China. Many thanks to Prof. Yuanbo He for the invitation.</p>
+        </div>
+        <img src="/assets/img/news/2026-cicc-embodied-intelligence-invited-talk.png" alt="Conference speaker poster featuring Prof. Yao at the 2026 CICC Conference on Embodied Intelligent Systems and Applications">
+      </article>
+
+      <article class="home-news-item">
+        <div class="home-news-copy">
+          <time datetime="2026-12-12">12. Dec. 2026</time>
+          <p>Prof. Yao gave an invited talk at the 11th International Conference on Soft Robotics in Dalian, China. Many thanks to Prof. Jian Li for the invitation.</p>
+        </div>
+        <img src="/assets/img/news/2026-soft-robotics-conference-invited-talk.jpg" alt="Prof. Yao giving an invited talk at the 11th International Conference on Soft Robotics in Dalian">
+      </article>
+
+      <article class="home-news-item">
+        <div class="home-news-copy">
           <time datetime="2026-12-06">6-7. Dec. 2026</time>
           <p>Prof. Yao chaired Special Invited Session 10: Tactile and Haptic Interfaces for Embodied AI at IEEE-EPIC 2026 in Shenzhen, China.</p>
         </div>
         <img src="/assets/img/news/2026-ieee-epic-session-10.png" alt="Programme for IEEE-EPIC 2026 Special Invited Session 10 chaired by Prof. Yao">
       </article>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-12-05">5. Dec. 2026</time>
-          <p>Prof. Yao gave an invited talk at Advanced Device Forum 2026 at The Hong Kong University of Science and Technology (Guangzhou). Many thanks to Prof. Sihan Chen for the invitation.</p>
-        </div>
-        <img src="/assets/img/news/2026-hkust-gz-advanced-device-forum.jpg" alt="Programme for Advanced Device Forum 2026 at HKUST (Guangzhou)">
-      </article>
-
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-11-15">15. Nov. 2026</time>
-          <p>Prof. Yao gave an invited talk at the Flexible Electronic Devices and Brain-Computer Interfaces forum of the 6th Chinese Institute of Electronics Semiconductor Young Scholars Conference in Nanjing, China. Many thanks to Prof. Lijia Pan for the invitation.</p>
-        </div>
-        <img src="/assets/img/news/2026-cie-semiconductor-conference.jpg" alt="Prof. Yao's name card at the 6th Chinese Institute of Electronics Semiconductor Young Scholars Conference">
-      </article>
-
       <details class="home-news-more">
         <summary><span class="home-news-more-open">Show more</span><span class="home-news-more-close">Show less</span></summary>
+
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-12-05">5. Dec. 2026</time>
+            <p>Prof. Yao gave an invited talk at Advanced Device Forum 2026 at The Hong Kong University of Science and Technology (Guangzhou). Many thanks to Prof. Sihan Chen for the invitation.</p>
+          </div>
+          <img src="/assets/img/news/2026-hkust-gz-advanced-device-forum.jpg" alt="Programme for Advanced Device Forum 2026 at HKUST (Guangzhou)">
+        </article>
+
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-11-15">15. Nov. 2026</time>
+            <p>Prof. Yao gave an invited talk at the Flexible Electronic Devices and Brain-Computer Interfaces forum of the 6th Chinese Institute of Electronics Semiconductor Young Scholars Conference in Nanjing, China. Many thanks to Prof. Lijia Pan for the invitation.</p>
+          </div>
+          <img src="/assets/img/news/2026-cie-semiconductor-conference.jpg" alt="Prof. Yao's name card at the 6th Chinese Institute of Electronics Semiconductor Young Scholars Conference">
+        </article>
 
         <article class="home-news-item">
           <div class="home-news-copy">
@@ -46,7 +62,7 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
           </div>
           <img src="/assets/img/news/2026-bmemat-am-invited-talk.jpg" alt="Prof. Yao giving an invited talk at the 3rd BMEMat-Advanced Materials Joint Symposium">
         </article>
-  
+
         <article class="home-news-item">
           <div class="home-news-copy">
             <time datetime="2026-10-23">23-25. Oct. 2026</time>
@@ -54,7 +70,7 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
           </div>
           <img src="/assets/img/news/2026-isfse-session-chair.jpg" alt="ISFSE 2026 conference materials and Prof. Yao's name card">
         </article>
-  
+
         <article class="home-news-item">
           <div class="home-news-copy">
             <time datetime="2026-10-18">18. Oct. 2026</time>
@@ -62,7 +78,7 @@ subtitle: " HKUST • Division of Integrative Systems and Design"
           </div>
           <img src="/assets/img/news/2026-icbe-invited-speaker.jpg" alt="Prof. Yao giving an invited talk at ICBE 2026 in Beijing">
         </article>
-  
+
         <article class="home-news-item">
           <div class="home-news-copy">
             <time datetime="2026-08-04">4-6. Aug. 2026</time>

@@ -17,30 +17,46 @@ en_url: /
 
       <article class="home-news-item">
         <div class="home-news-copy">
+          <time datetime="2026-12-13">2026年12月13日</time>
+          <p>姚教授受邀在深圳举行的 2026 CICC 第二届具身智能系统及应用大会作邀请报告。感谢贺渊博教授的邀请。</p>
+        </div>
+        <img src="/assets/img/news/2026-cicc-embodied-intelligence-invited-talk.png" alt="2026 CICC 第二届具身智能系统及应用大会报告专家海报">
+      </article>
+
+      <article class="home-news-item">
+        <div class="home-news-copy">
+          <time datetime="2026-12-12">2026年12月12日</time>
+          <p>姚教授受邀在大连举行的第十一届软体机器人大会作邀请报告。感谢李健教授的邀请。</p>
+        </div>
+        <img src="/assets/img/news/2026-soft-robotics-conference-invited-talk.jpg" alt="姚教授在大连举行的第十一届软体机器人大会作邀请报告">
+      </article>
+
+      <article class="home-news-item">
+        <div class="home-news-copy">
           <time datetime="2026-12-06">2026年12月6-7日</time>
           <p>姚教授在深圳举行的 IEEE-EPIC 2026 会议上担任特别邀请专题 10“面向具身智能的触觉与触感交互界面”主席。</p>
         </div>
         <img src="/assets/img/news/2026-ieee-epic-session-10.png" alt="姚教授担任主席的 IEEE-EPIC 2026 特别邀请专题 10 议程">
       </article>
 
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-12-05">2026年12月5日</time>
-          <p>姚教授受邀在香港科技大学（广州）Advanced Device Forum 2026 作报告。感谢陈思翰教授的邀请。</p>
-        </div>
-        <img src="/assets/img/news/2026-hkust-gz-advanced-device-forum.jpg" alt="香港科技大学（广州）Advanced Device Forum 2026 议程">
-      </article>
-
-      <article class="home-news-item">
-        <div class="home-news-copy">
-          <time datetime="2026-11-15">2026年11月15日</time>
-          <p>姚教授受邀在南京举行的第6届中国电子学会半导体青年学术会议“柔性电子器件与脑机接口专题论坛”作邀请报告。感谢潘力佳教授的邀请。</p>
-        </div>
-        <img src="/assets/img/news/2026-cie-semiconductor-conference.jpg" alt="第6届中国电子学会半导体青年学术会议姚教授席卡">
-      </article>
-
       <details class="home-news-more">
         <summary><span class="home-news-more-open">展开更多</span><span class="home-news-more-close">收起</span></summary>
+
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-12-05">2026年12月5日</time>
+            <p>姚教授受邀在香港科技大学（广州）Advanced Device Forum 2026 作报告。感谢陈思翰教授的邀请。</p>
+          </div>
+          <img src="/assets/img/news/2026-hkust-gz-advanced-device-forum.jpg" alt="香港科技大学（广州）Advanced Device Forum 2026 议程">
+        </article>
+
+        <article class="home-news-item">
+          <div class="home-news-copy">
+            <time datetime="2026-11-15">2026年11月15日</time>
+            <p>姚教授受邀在南京举行的第6届中国电子学会半导体青年学术会议“柔性电子器件与脑机接口专题论坛”作邀请报告。感谢潘力佳教授的邀请。</p>
+          </div>
+          <img src="/assets/img/news/2026-cie-semiconductor-conference.jpg" alt="第6届中国电子学会半导体青年学术会议姚教授席卡">
+        </article>
 
         <article class="home-news-item">
           <div class="home-news-copy">
@@ -49,7 +65,7 @@ en_url: /
           </div>
           <img src="/assets/img/news/2026-bmemat-am-invited-talk.jpg" alt="姚教授在第三届 BMEMat-Advanced Materials 联合研讨会上作邀请报告">
         </article>
-  
+
         <article class="home-news-item">
           <div class="home-news-copy">
             <time datetime="2026-10-23">2026年10月23-25日</time>
@@ -57,7 +73,7 @@ en_url: /
           </div>
           <img src="/assets/img/news/2026-isfse-session-chair.jpg" alt="ISFSE 2026 会议资料及姚教授的席卡">
         </article>
-  
+
         <article class="home-news-item">
           <div class="home-news-copy">
             <time datetime="2026-10-18">2026年10月18日</time>
@@ -65,7 +81,7 @@ en_url: /
           </div>
           <img src="/assets/img/news/2026-icbe-invited-speaker.jpg" alt="姚教授在北京举行的 ICBE 2026 作邀请报告">
         </article>
-  
+
         <article class="home-news-item">
           <div class="home-news-copy">
             <time datetime="2026-08-04">2026年8月4-6日</time>
