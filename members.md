@@ -172,7 +172,7 @@ permalink: /members/
   </div>
 
   <div class="member-card">
-    <img class="member-photo" src="{{ '/photos/member/chengyu.jpg' | relative_url }}" alt="chengyu">
+    <img class="member-photo" src="{{ '/photos/member/chengyu.png' | relative_url }}" alt="chengyu">
     <div class="member-info">
       <div class="member-name">WU Chengyu</div>
       <div class="member-line">10. 2026-</div>
