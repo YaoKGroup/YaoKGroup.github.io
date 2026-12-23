@@ -143,6 +143,13 @@ permalink: /gallery/
 
   <div class="gallery-grid" id="gallery-grid">
     <div class="gallery-item" data-category="bites">
+      <img src="{{ site.baseurl }}/photos/bites/261222.jpg" alt="261222">
+      <div class="gallery-overlay">
+        <span class="overlay-title">Winter Solstice</span>
+        <span class="overlay-desc">2026-12-22 · We had tangyuan</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="bites">
       <img src="{{ site.baseurl }}/photos/bites/261202.jpg" alt="261202">
       <div class="gallery-overlay">
         <span class="overlay-title">Celebrating Garson becoming Dr. Chen</span>
