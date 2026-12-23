@@ -27,6 +27,54 @@ en_url: /gallery/
     #custom-gallery-container .gallery-item:hover img { transform: scale(1.05); }
     .overlay-title { font-family: inherit; font-size: 1rem; font-weight: 500; display: block; margin: 0 0 2px 0; padding: 0; line-height: 1.15; }
     .overlay-desc { font-family: inherit; font-size: 0.8rem; opacity: 0.9; display: block; line-height: 1.2; margin: 0; padding: 0; }
+
+    #custom-gallery-container .gallery-like-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 3;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      background: rgba(0, 51, 103, 0.48);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      opacity: 0.88;
+      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+    }
+    #custom-gallery-container .gallery-like-btn:hover {
+      opacity: 1;
+      background: rgba(0, 51, 103, 0.85);
+      transform: scale(1.08);
+    }
+    #custom-gallery-container .gallery-like-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 0.2s ease, fill 0.2s ease;
+    }
+    #custom-gallery-container .gallery-like-btn.liked {
+      opacity: 1;
+      background: var(--gold-accent, #BE9006);
+      border-color: var(--gold-hover, #D4A017);
+      color: #fff;
+      box-shadow: 0 2px 10px rgba(153, 102, 0, 0.45);
+    }
+    #custom-gallery-container .gallery-like-btn.liked svg {
+      fill: #fff;
+      transform: scale(1.1);
+    }
   </style>
 
   <div class="gallery-filters">
@@ -261,6 +309,59 @@ en_url: /gallery/
             }
           });
         });
+      });
+
+      const STORAGE_KEY = 'yaok_gallery_likes_v1';
+      let likedSet;
+      try {
+        likedSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
+      } catch (e) {
+        likedSet = new Set();
+      }
+      function saveLikes() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(likedSet)));
+        } catch (e) {}
+      }
+      items.forEach(item => {
+        const img = item.querySelector('img');
+        if (!img) return;
+        const src = (img.getAttribute('src') || '').split('?')[0];
+        const match = src.match(/photos\/(.+)$/);
+        const photoId = match ? match[1] : src;
+        const titleEl = item.querySelector('.overlay-title');
+        const photoTitle = titleEl ? titleEl.textContent.trim() : (img.getAttribute('alt') || photoId);
+        const category = item.getAttribute('data-category') || 'other';
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'gallery-like-btn' + (likedSet.has(photoId) ? ' liked' : '');
+        btn.setAttribute('aria-label', '点赞 ' + photoTitle);
+        btn.setAttribute('aria-pressed', likedSet.has(photoId) ? 'true' : 'false');
+        btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>';
+
+        btn.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          const nowLiked = !likedSet.has(photoId);
+          if (nowLiked) {
+            likedSet.add(photoId);
+            btn.classList.add('liked');
+            btn.setAttribute('aria-pressed', 'true');
+            if (typeof window.umami !== 'undefined' && typeof window.umami.track === 'function') {
+              window.umami.track('gallery_like', { photo: photoId, title: photoTitle, category: category, lang: 'zh' });
+            }
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'gallery_like', { photo_id: photoId, photo_title: photoTitle, photo_category: category, page_lang: 'zh' });
+            }
+          } else {
+            likedSet.delete(photoId);
+            btn.classList.remove('liked');
+            btn.setAttribute('aria-pressed', 'false');
+          }
+          saveLikes();
+        });
+        item.appendChild(btn);
       });
     });
   </script>
