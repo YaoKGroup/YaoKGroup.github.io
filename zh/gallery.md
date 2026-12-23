@@ -35,11 +35,8 @@ en_url: /gallery/
       z-index: 3;
       width: 34px;
       height: 34px;
-      border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.45);
-      background: rgba(0, 51, 103, 0.48);
-      backdrop-filter: blur(4px);
-      -webkit-backdrop-filter: blur(4px);
+      border: none;
+      background: transparent;
       color: #fff;
       display: flex;
       align-items: center;
@@ -58,27 +55,27 @@ en_url: /gallery/
       transform: translateY(0);
     }
     #custom-gallery-container .gallery-item:hover .gallery-like-btn:hover {
-      background: rgba(0, 51, 103, 0.85);
-      transform: scale(1.08);
+      background: transparent;
+      transform: scale(1.15);
+    }
+    #custom-gallery-container .gallery-like-btn:focus {
+      outline: none;
     }
     #custom-gallery-container .gallery-like-btn svg {
-      width: 16px;
-      height: 16px;
+      width: 22px;
+      height: 22px;
       fill: none;
-      stroke: currentColor;
+      stroke: #fff;
       stroke-width: 2;
       stroke-linecap: round;
       stroke-linejoin: round;
-      transition: transform 0.2s ease, fill 0.2s ease;
-    }
-    #custom-gallery-container .gallery-like-btn.liked {
-      background: var(--gold-accent, #BE9006);
-      border-color: var(--gold-hover, #D4A017);
-      color: #fff;
-      box-shadow: 0 2px 10px rgba(153, 102, 0, 0.45);
+      filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.55));
+      transition: transform 0.2s ease, fill 0.2s ease, stroke 0.2s ease;
     }
     #custom-gallery-container .gallery-like-btn.liked svg {
-      fill: #fff;
+      fill: var(--gold-hover, #D4A017);
+      stroke: var(--gold-hover, #D4A017);
+      filter: drop-shadow(0 1px 6px rgba(153, 102, 0, 0.5));
       transform: scale(1.1);
     }
   </style>
