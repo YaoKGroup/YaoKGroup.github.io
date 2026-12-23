@@ -419,6 +419,18 @@ permalink: /gallery/
       });
 
       const STORAGE_KEY = 'yaok_gallery_likes_v1';
+      const SENT_KEY = 'yaok_gallery_likes_sent_v1';
+      let sentSet;
+      try {
+        sentSet = new Set(JSON.parse(localStorage.getItem(SENT_KEY) || '[]'));
+      } catch (e) {
+        sentSet = new Set();
+      }
+      function saveSent() {
+        try {
+          localStorage.setItem(SENT_KEY, JSON.stringify(Array.from(sentSet)));
+        } catch (e) {}
+      }
       let likedSet;
       try {
         likedSet = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
@@ -455,11 +467,15 @@ permalink: /gallery/
             likedSet.add(photoId);
             btn.classList.add('liked');
             btn.setAttribute('aria-pressed', 'true');
-            if (typeof window.umami !== 'undefined' && typeof window.umami.track === 'function') {
-              window.umami.track('gallery_like', { photo: photoId, title: photoTitle, category: category, lang: 'en' });
-            }
-            if (typeof window.gtag === 'function') {
-              window.gtag('event', 'gallery_like', { photo_id: photoId, photo_title: photoTitle, photo_category: category, page_lang: 'en' });
+            if (!sentSet.has(photoId)) {
+              sentSet.add(photoId);
+              saveSent();
+              if (typeof window.umami !== 'undefined' && typeof window.umami.track === 'function') {
+                window.umami.track('gallery_like', { photo: photoId, title: photoTitle, category: category, lang: 'en' });
+              }
+              if (typeof window.gtag === 'function') {
+                window.gtag('event', 'gallery_like', { photo_id: photoId, photo_title: photoTitle, photo_category: category, page_lang: 'en' });
+              }
             }
           } else {
             likedSet.delete(photoId);
