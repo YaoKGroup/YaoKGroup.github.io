@@ -39,6 +39,13 @@ en_url: /gallery/
 
     <div class="gallery-grid" id="gallery-grid">
     <div class="gallery-item" data-category="bites">
+      <img src="{{ site.baseurl }}/photos/bites/261222.jpg" alt="261222">
+      <div class="gallery-overlay">
+        <span class="overlay-title">冬至</span>
+        <span class="overlay-desc">2026-12-22 · 我们吃了汤圆</span>
+      </div>
+    </div>
+    <div class="gallery-item" data-category="bites">
       <img src="{{ site.baseurl }}/photos/bites/261202.jpg" alt="261202">
       <div class="gallery-overlay">
         <span class="overlay-title">庆祝刚胜成为陈博士</span>
