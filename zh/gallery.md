@@ -46,11 +46,18 @@ en_url: /gallery/
       justify-content: center;
       cursor: pointer;
       padding: 0;
-      opacity: 0.88;
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-5px);
+      transition: all 0.3s ease;
     }
-    #custom-gallery-container .gallery-like-btn:hover {
+    #custom-gallery-container .gallery-item:hover .gallery-like-btn,
+    #custom-gallery-container .gallery-item:focus-within .gallery-like-btn {
       opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    #custom-gallery-container .gallery-item:hover .gallery-like-btn:hover {
       background: rgba(0, 51, 103, 0.85);
       transform: scale(1.08);
     }
@@ -65,7 +72,6 @@ en_url: /gallery/
       transition: transform 0.2s ease, fill 0.2s ease;
     }
     #custom-gallery-container .gallery-like-btn.liked {
-      opacity: 1;
       background: var(--gold-accent, #BE9006);
       border-color: var(--gold-hover, #D4A017);
       color: #fff;
